@@ -1,12 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Anthony Njeri | Data Scientist</title>
-  <style>
-    body { font-family: Arial; margin: 40px; background: #f5f5f5; }
-    h1, h2 { color: #2c3e50; }
-    .card { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; }
-  </style>
+
 </head>
 <body>
 
